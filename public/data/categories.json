@@ -1,0 +1,252 @@
+{
+  "categories": [
+    {
+      "id": "cat1",
+      "name": "Electronics",
+      "slug": "electronics",
+      "description": "Latest gadgets and electronic devices",
+      "icon": "Laptop",
+      "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?w=400&h=300&fit=crop",
+      "parentId": null,
+      "subCategories": [
+        {
+          "id": "cat1-1",
+          "name": "Smartphones",
+          "slug": "smartphones",
+          "count": 145
+        },
+        {
+          "id": "cat1-2",
+          "name": "Laptops",
+          "slug": "laptops",
+          "count": 89
+        },
+        {
+          "id": "cat1-3",
+          "name": "Accessories",
+          "slug": "accessories",
+          "count": 234
+        }
+      ],
+      "productCount": 468,
+      "featured": true
+    },
+    {
+      "id": "cat2",
+      "name": "Fashion",
+      "slug": "fashion",
+      "description": "Trendy clothing and accessories",
+      "icon": "Shirt",
+      "image": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=400&h=300&fit=crop",
+      "parentId": null,
+      "subCategories": [
+        {
+          "id": "cat2-1",
+          "name": "Men's Clothing",
+          "slug": "mens-clothing",
+          "count": 267
+        },
+        {
+          "id": "cat2-2",
+          "name": "Women's Clothing",
+          "slug": "womens-clothing",
+          "count": 389
+        },
+        {
+          "id": "cat2-3",
+          "name": "Accessories",
+          "slug": "fashion-accessories",
+          "count": 156
+        }
+      ],
+      "productCount": 812,
+      "featured": true
+    },
+    {
+      "id": "cat3",
+      "name": "Home & Living",
+      "slug": "home-living",
+      "description": "Furniture and home decor",
+      "icon": "Home",
+      "image": "https://images.unsplash.com/photo-1484101403633-562f891dc89a?w=400&h=300&fit=crop",
+      "parentId": null,
+      "subCategories": [
+        {
+          "id": "cat3-1",
+          "name": "Furniture",
+          "slug": "furniture",
+          "count": 178
+        },
+        {
+          "id": "cat3-2",
+          "name": "Decor",
+          "slug": "decor",
+          "count": 234
+        },
+        {
+          "id": "cat3-3",
+          "name": "Kitchen",
+          "slug": "kitchen",
+          "count": 145
+        }
+      ],
+      "productCount": 557,
+      "featured": true
+    },
+    {
+      "id": "cat4",
+      "name": "Sports & Outdoors",
+      "slug": "sports-outdoors",
+      "description": "Sporting goods and outdoor equipment",
+      "icon": "Dumbbell",
+      "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=400&h=300&fit=crop",
+      "parentId": null,
+      "subCategories": [
+        {
+          "id": "cat4-1",
+          "name": "Fitness Equipment",
+          "slug": "fitness",
+          "count": 123
+        },
+        {
+          "id": "cat4-2",
+          "name": "Outdoor Gear",
+          "slug": "outdoor-gear",
+          "count": 98
+        },
+        {
+          "id": "cat4-3",
+          "name": "Team Sports",
+          "slug": "team-sports",
+          "count": 156
+        }
+      ],
+      "productCount": 377,
+      "featured": false
+    },
+    {
+      "id": "cat5",
+      "name": "Books & Media",
+      "slug": "books-media",
+      "description": "Books, movies, and music",
+      "icon": "Book",
+      "image": "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=400&h=300&fit=crop",
+      "parentId": null,
+      "subCategories": [
+        {
+          "id": "cat5-1",
+          "name": "Books",
+          "slug": "books",
+          "count": 567
+        },
+        {
+          "id": "cat5-2",
+          "name": "Movies",
+          "slug": "movies",
+          "count": 234
+        },
+        {
+          "id": "cat5-3",
+          "name": "Music",
+          "slug": "music",
+          "count": 189
+        }
+      ],
+      "productCount": 990,
+      "featured": false
+    },
+    {
+      "id": "cat6",
+      "name": "Beauty & Personal Care",
+      "slug": "beauty-personal-care",
+      "description": "Cosmetics and personal care products",
+      "icon": "Sparkles",
+      "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400&h=300&fit=crop",
+      "parentId": null,
+      "subCategories": [
+        {
+          "id": "cat6-1",
+          "name": "Skincare",
+          "slug": "skincare",
+          "count": 278
+        },
+        {
+          "id": "cat6-2",
+          "name": "Makeup",
+          "slug": "makeup",
+          "count": 345
+        },
+        {
+          "id": "cat6-3",
+          "name": "Hair Care",
+          "slug": "hair-care",
+          "count": 167
+        }
+      ],
+      "productCount": 790,
+      "featured": true
+    },
+    {
+      "id": "cat7",
+      "name": "Toys & Games",
+      "slug": "toys-games",
+      "description": "Toys for all ages",
+      "icon": "Gamepad2",
+      "image": "https://images.unsplash.com/photo-1515488764276-beab7607c1e6?w=400&h=300&fit=crop",
+      "parentId": null,
+      "subCategories": [
+        {
+          "id": "cat7-1",
+          "name": "Action Figures",
+          "slug": "action-figures",
+          "count": 189
+        },
+        {
+          "id": "cat7-2",
+          "name": "Board Games",
+          "slug": "board-games",
+          "count": 145
+        },
+        {
+          "id": "cat7-3",
+          "name": "Educational",
+          "slug": "educational",
+          "count": 234
+        }
+      ],
+      "productCount": 568,
+      "featured": false
+    },
+    {
+      "id": "cat8",
+      "name": "Automotive",
+      "slug": "automotive",
+      "description": "Car parts and accessories",
+      "icon": "Car",
+      "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=400&h=300&fit=crop",
+      "parentId": null,
+      "subCategories": [
+        {
+          "id": "cat8-1",
+          "name": "Car Parts",
+          "slug": "car-parts",
+          "count": 267
+        },
+        {
+          "id": "cat8-2",
+          "name": "Car Accessories",
+          "slug": "car-accessories",
+          "count": 189
+        },
+        {
+          "id": "cat8-3",
+          "name": "Tools",
+          "slug": "automotive-tools",
+          "count": 134
+        }
+      ],
+      "productCount": 590,
+      "featured": false
+    }
+  ]
+}

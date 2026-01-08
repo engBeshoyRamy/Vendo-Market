@@ -1,0 +1,15 @@
+[
+  {
+    "id": "prod_1",
+    "vendorId": "vendor_1",
+    "name": "Premium Wireless Headphones",
+    "description": "High-quality wireless headphones with noise cancellation",
+    "price": 299.99,
+    "category": "electronics",
+    "images": ["/images/headphones.jpg"],
+    "stock": 50,
+    "rating": 4.5,
+    "reviews": 128,
+    "status": "approved"
+  }
+]

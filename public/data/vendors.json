@@ -1,0 +1,115 @@
+{
+  "vendors": [
+    {
+      "id": "v1",
+      "name": "TechHub Electronics",
+      "email": "contact@techhub.com",
+      "storeName": "TechHub Store",
+      "description": "Premium electronics and gadgets for tech enthusiasts",
+      "logo": "https://api.dicebear.com/7.x/shapes/svg?seed=techhub",
+      "banner": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=1200&h=400&fit=crop",
+      "rating": 4.8,
+      "totalSales": 1250,
+      "joinedDate": "2023-01-15",
+      "status": "approved",
+      "category": "Electronics",
+      "location": "San Francisco, CA",
+      "shippingMethods": ["Standard", "Express", "International"],
+      "returnPolicy": "30-day return policy",
+      "contactPhone": "+1-555-0123",
+      "socialLinks": {
+        "facebook": "https://facebook.com/techhub",
+        "twitter": "https://twitter.com/techhub",
+        "instagram": "https://instagram.com/techhub"
+      }
+    },
+    {
+      "id": "v2",
+      "name": "Fashion Forward",
+      "email": "hello@fashionforward.com",
+      "storeName": "Fashion Forward Boutique",
+      "description": "Trendy fashion and accessories for the modern lifestyle",
+      "logo": "https://api.dicebear.com/7.x/shapes/svg?seed=fashion",
+      "banner": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200&h=400&fit=crop",
+      "rating": 4.6,
+      "totalSales": 890,
+      "joinedDate": "2023-03-20",
+      "status": "approved",
+      "category": "Fashion",
+      "location": "New York, NY",
+      "shippingMethods": ["Standard", "Express"],
+      "returnPolicy": "14-day return policy",
+      "contactPhone": "+1-555-0124",
+      "socialLinks": {
+        "facebook": "https://facebook.com/fashionforward",
+        "instagram": "https://instagram.com/fashionforward"
+      }
+    },
+    {
+      "id": "v3",
+      "name": "Home Essentials Co.",
+      "email": "info@homeessentials.com",
+      "storeName": "Home Essentials",
+      "description": "Quality home decor and lifestyle products",
+      "logo": "https://api.dicebear.com/7.x/shapes/svg?seed=home",
+      "banner": "https://images.unsplash.com/photo-1484101403633-562f891dc89a?w=1200&h=400&fit=crop",
+      "rating": 4.9,
+      "totalSales": 2100,
+      "joinedDate": "2022-11-10",
+      "status": "approved",
+      "category": "Home & Living",
+      "location": "Austin, TX",
+      "shippingMethods": ["Standard", "Express", "White Glove"],
+      "returnPolicy": "60-day return policy",
+      "contactPhone": "+1-555-0125",
+      "socialLinks": {
+        "facebook": "https://facebook.com/homeessentials",
+        "pinterest": "https://pinterest.com/homeessentials"
+      }
+    },
+    {
+      "id": "v4",
+      "name": "Sports Pro",
+      "email": "sales@sportspro.com",
+      "storeName": "Sports Pro Shop",
+      "description": "Professional sports equipment and athletic wear",
+      "logo": "https://api.dicebear.com/7.x/shapes/svg?seed=sports",
+      "banner": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1200&h=400&fit=crop",
+      "rating": 4.7,
+      "totalSales": 1560,
+      "joinedDate": "2023-02-05",
+      "status": "approved",
+      "category": "Sports",
+      "location": "Seattle, WA",
+      "shippingMethods": ["Standard", "Express"],
+      "returnPolicy": "30-day return policy",
+      "contactPhone": "+1-555-0126",
+      "socialLinks": {
+        "instagram": "https://instagram.com/sportspro",
+        "youtube": "https://youtube.com/sportspro"
+      }
+    },
+    {
+      "id": "v5",
+      "name": "Artisan Crafts",
+      "email": "contact@artisancrafts.com",
+      "storeName": "Artisan Crafts Studio",
+      "description": "Handmade crafts and unique artisanal products",
+      "logo": "https://api.dicebear.com/7.x/shapes/svg?seed=artisan",
+      "banner": "https://images.unsplash.com/photo-1452860606245-08befc0ff44b?w=1200&h=400&fit=crop",
+      "rating": 4.9,
+      "totalSales": 670,
+      "joinedDate": "2023-04-12",
+      "status": "pending",
+      "category": "Handmade",
+      "location": "Portland, OR",
+      "shippingMethods": ["Standard"],
+      "returnPolicy": "No returns on custom items",
+      "contactPhone": "+1-555-0127",
+      "socialLinks": {
+        "etsy": "https://etsy.com/artisancrafts",
+        "instagram": "https://instagram.com/artisancrafts"
+      }
+    }
+  ]
+}
